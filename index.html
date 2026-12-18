@@ -1,0 +1,356 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malik Mumbai | Official Telegram Channel</title>
+    <meta name="description" content="Join Malik Mumbai on Telegram for daily sessions, instant updates, and active community insights. Free access.">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Cinzel, Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ==========================================
+         META PIXEL CODE (Replace YOUR_PIXEL_ID)
+         ========================================== -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        
+        // TODO: Replace 'YOUR_PIXEL_ID' with your actual Meta Pixel ID
+        fbq('init', 'YOUR_PIXEL_ID');
+        fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none"
+             src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"/>
+    </noscript>
+    <!-- End Meta Pixel Code -->
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                        royal: ['Cinzel', 'serif'],
+                    },
+                    colors: {
+                        obsidian: {
+                            950: '#070709',
+                            900: '#0d0d12',
+                            800: '#15151d',
+                        },
+                        gold: {
+                            200: '#fde68a',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                        },
+                        telegram: {
+                            400: '#38bdf8',
+                            500: '#0088cc',
+                            600: '#0077b5',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #070709;
+            color: #f4f4f5;
+            -webkit-tap-highlight-color: transparent;
+            overflow-x: hidden;
+        }
+
+        /* Delicate Luxury Grid Overlay */
+        .bg-luxury-grid {
+            background-image: 
+                linear-gradient(to right, rgba(245, 158, 11, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(245, 158, 11, 0.04) 1px, transparent 1px);
+            background-size: 36px 36px;
+        }
+
+        /* Metallic Gold Gradient Text */
+        .text-gold-metallic {
+            background: linear-gradient(135deg, #fde68a 0%, #f59e0b 45%, #b45309 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Animated Glow Orbs */
+        @keyframes float-orb {
+            0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.22; }
+            50% { transform: translate(20px, -25px) scale(1.08); opacity: 0.34; }
+        }
+        .orb-1 {
+            animation: float-orb 10s ease-in-out infinite;
+        }
+        .orb-2 {
+            animation: float-orb 13s ease-in-out infinite reverse;
+        }
+
+        /* Glassmorphism Card */
+        .glass-card {
+            background: rgba(18, 18, 26, 0.65);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(251, 191, 36, 0.14);
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(251, 191, 36, 0.38);
+            box-shadow: 0 12px 32px -10px rgba(245, 158, 11, 0.2);
+        }
+
+        /* Glowing Rotating Aura for MM Emblem */
+        @keyframes aura-spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .aura-ring {
+            background: conic-gradient(from 0deg, transparent 0%, #f59e0b 25%, #fde68a 50%, #b45309 75%, transparent 100%);
+            animation: aura-spin 6s linear infinite;
+        }
+
+        /* Shimmer & Pulse for Primary CTA */
+        @keyframes cta-pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(0, 136, 204, 0.6), 0 10px 25px -5px rgba(0, 136, 204, 0.45); }
+            50% { box-shadow: 0 0 0 12px rgba(0, 136, 204, 0), 0 14px 30px -5px rgba(56, 189, 248, 0.55); }
+        }
+        .btn-cta-shimmer {
+            position: relative;
+            overflow: hidden;
+            animation: cta-pulse 2.4s infinite;
+        }
+        .btn-cta-shimmer::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transform: skewX(-20deg);
+            animation: shine-sweep 3.2s infinite;
+        }
+        @keyframes shine-sweep {
+            0% { left: -100%; }
+            45%, 100% { left: 160%; }
+        }
+
+        /* FAQ Smooth Accordion */
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease, padding 0.35s ease;
+        }
+        .faq-item.open .faq-answer {
+            max-height: 180px;
+        }
+        .faq-item.open .faq-chevron {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-obsidian-950 text-zinc-100 antialiased pb-24 sm:pb-0 relative">
+
+    <!-- Ambient Animated Background Orbs & Grid -->
+    <div class="fixed inset-0 bg-luxury-grid pointer-events-none z-0"></div>
+    <div class="fixed top-[-10%] left-[10%] w-72 h-72 sm:w-96 sm:h-96 bg-amber-500/20 rounded-full blur-[110px] orb-1 pointer-events-none z-0"></div>
+    <div class="fixed bottom-[5%] right-[5%] w-72 h-72 sm:w-96 sm:h-96 bg-amber-600/15 rounded-full blur-[120px] orb-2 pointer-events-none z-0"></div>
+
+    <!-- Main Wrapper -->
+    <div class="relative z-10 min-h-screen flex flex-col">
+
+        <!-- Sticky Top Bar -->
+        <header class="w-full py-3.5 px-4 border-b border-amber-500/15 bg-obsidian-950/75 backdrop-blur-md sticky top-0 z-40">
+            <div class="max-w-4xl mx-auto flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-gold-200 via-gold-500 to-gold-700 flex items-center justify-center text-obsidian-950 font-royal font-extrabold text-xs shadow-lg shadow-amber-500/25">
+                        MM
+                    </div>
+                    <span class="font-royal font-bold text-sm sm:text-base tracking-wider text-white">
+                        MALIK <span class="text-gold-400">MUMBAI</span>
+                    </span>
+                </div>
+
+                <!-- Animated Live Indicator Pill -->
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-obsidian-800/90 border border-amber-500/30 text-[10px] sm:text-xs font-semibold tracking-wide text-gold-200">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                    <span>OFFICIAL &bull; FREE ACCESS</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex-1 w-full max-w-4xl mx-auto px-4 pt-8 pb-14 sm:pt-14 sm:pb-18">
+
+            <!-- 1. Hero Section -->
+            <section class="text-center flex flex-col items-center">
+                <!-- Stylized Crown & MM Monogram with Glowing Aura Ring -->
+                <div class="relative mb-6 w-28 h-28 sm:w-32 sm:h-32 flex items-center justify-center">
+                    <div class="absolute inset-0 rounded-full aura-ring blur-[1px]"></div>
+                    <div class="relative w-[104px] h-[104px] sm:w-[120px] sm:h-[120px] rounded-full bg-obsidian-900 border border-amber-500/30 flex flex-col items-center justify-center shadow-2xl">
+                        <!-- Minimal Royal Crown SVG -->
+                        <svg class="w-6 h-6 sm:w-7 sm:h-7 text-gold-400 mb-0.5 drop-shadow-[0_0_8px_rgba(251,191,36,0.6)]" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"/>
+                        </svg>
+                        <span class="font-royal font-extrabold text-3xl sm:text-4xl text-gold-metallic tracking-wider leading-none">
+                            MM
+                        </span>
+                    </div>
+                    <!-- Verified Check Badge -->
+                    <div title="Verified Official Channel" class="absolute bottom-1 right-1 w-8 h-8 rounded-full bg-telegram-500 border-2 border-obsidian-950 flex items-center justify-center text-white shadow-lg shadow-telegram-500/40">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Live Top Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-gold-200 text-[11px] sm:text-xs font-semibold uppercase tracking-widest mb-4">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                    OFFICIAL TELEGRAM CHANNEL &bull; FREE ACCESS
+                </div>
+
+                <!-- Headline -->
+                <h1 class="font-royal font-extrabold text-4xl sm:text-6xl tracking-wide leading-tight mb-3">
+                    <span class="text-white">MALIK</span> <span class="text-gold-metallic">MUMBAI</span>
+                </h1>
+
+                <!-- Tagline -->
+                <p class="font-heading text-zinc-300 text-sm sm:text-lg max-w-xl leading-relaxed mb-8">
+                    Join our fast-growing Telegram community for daily updates, real-time alerts, and direct insights&mdash;delivered straight to your phone.
+                </p>
+
+                <!-- Primary Shimmer CTA Button -->
+                <button type="button" onclick="trackTelegramJoin(this)"
+                        class="btn-cta-shimmer w-full sm:w-auto inline-flex items-center justify-center gap-3 px-9 py-4 sm:py-5 rounded-2xl bg-gradient-to-r from-telegram-600 via-telegram-500 to-telegram-400 text-white font-heading font-extrabold text-base sm:text-lg tracking-wide transition-transform active:scale-95">
+                    <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                    </svg>
+                    <span class="cta-label">JOIN TELEGRAM NOW</span>
+                </button>
+
+                <!-- Micro Trust Line -->
+                <p class="mt-3.5 text-xs text-zinc-400 flex items-center justify-center gap-2">
+                    <svg class="w-4 h-4 text-emerald-400" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+                    </svg>
+                    <span>100% Free to Join &bull; Instant Telegram Redirect</span>
+                </p>
+
+                <!-- Compact Highlight Strip -->
+                <div class="mt-9 w-full grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                    <div class="glass-card py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-semibold text-zinc-200">
+                        <span class="text-gold-400">&#9889;</span> Fast Updates
+                    </div>
+                    <div class="glass-card py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-semibold text-zinc-200">
+                        <span class="text-telegram-400">&#128172;</span> Direct Community
+                    </div>
+                    <div class="glass-card py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-semibold text-zinc-200">
+                        <span class="text-emerald-400">&#10004;</span> Free to Join
+                    </div>
+                    <div class="glass-card py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-semibold text-zinc-200">
+                        <span class="text-gold-400">&#128241;</span> Mobile Friendly
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Why Join (2x2 Glassmorphism Grid) -->
+            <section class="mt-14 sm:mt-16">
+                <div class="text-center mb-7">
+                    <span class="text-gold-400 text-xs font-bold uppercase tracking-widest">Exclusive Access</span>
+                    <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-white mt-1">Why Join Malik Mumbai?</h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Benefit 1 -->
+                    <div class="glass-card p-5 sm:p-6 rounded-2xl flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-amber-500/15 border border-amber-500/30 text-gold-400 flex items-center justify-center shrink-0 shadow-inner">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-base sm:text-lg text-white">Daily Timely Updates</h3>
+                            <p class="text-xs sm:text-sm text-zinc-400 mt-1 leading-relaxed">
+                                Receive structured daily posts and clear session insights directly from the official admin team.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Benefit 2 -->
+                    <div class="glass-card p-5 sm:p-6 rounded-2xl flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-telegram-500/15 border border-telegram-500/30 text-telegram-400 flex items-center justify-center shrink-0 shadow-inner">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-base sm:text-lg text-white">Instant Push Notifications</h3>
+                            <p class="text-xs sm:text-sm text-zinc-400 mt-1 leading-relaxed">
+                                Never miss an announcement or live update with real-time Telegram alerts right on your lock screen.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Benefit 3 -->
+                    <div class="glass-card p-5 sm:p-6 rounded-2xl flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center shrink-0 shadow-inner">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-base sm:text-lg text-white">Active Community Hub</h3>
+                            <p class="text-xs sm:text-sm text-zinc-400 mt-1 leading-relaxed">
+                                Be part of a dedicated, growing group of members who stay connected and informed every single day.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Benefit 4 -->
+                    <div class="glass-card p-5 sm:p-6 rounded-2xl flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-purple-500/15 border border-purple-500/30 text-purple-300 flex items-center justify-center shrink-0 shadow-inner">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-base sm:text-lg text-white">100% Free & Private</h3>
+                            <p class="text-xs sm:text-sm text-zinc-400 mt-1 leading-relaxed">
+                                No sign-up forms or fees. Your phone number stays completely private inside the Telegram channel.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. 2-Step Quick Join Timeline -->
+            <section class="mt-14 glass-card p-6 sm:p-8 rounded-3xl">
+                <div class="text-center mb-6">
+                    <h2 class="font-heading font-extrabold text-xl sm:text-2xl text-white">How to Join in 2 Quick Steps</h2>
+                    <p class="text-xs sm:text-sm text-zinc-400 mt-1">Takes less than 10 seconds to get started.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 relative">
+                    <div class="p-4
